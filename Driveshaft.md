@@ -1,4 +1,4 @@
-**Creating a New Project**
+# Creating a New Project
 
 To create a new project on Driveshaft, you must first create the google sheet for that project in the New America Live Data Folder (https://drive.google.com/drive/folders/0Bw63cW9v6EVgQ250NjZubl90b1E).
 
