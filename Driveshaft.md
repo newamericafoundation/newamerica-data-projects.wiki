@@ -1,6 +1,6 @@
 ### Creating a New Project
 
-To create a new project on Driveshaft, you must first create the google sheet for that project in the New America Live Data Folder (https://drive.google.com/drive/folders/0Bw63cW9v6EVgQ250NjZubl90b1E). Make sure that the project is published to the web (File > Publish to the Web)
+To create a new project on Driveshaft, you must first create the google sheet for that project. Make sure that the project is published to the web (File > Publish to the Web) and that the sharing settings are set to "On - Public on the Web"
 
 Then go to https://data-projects.herokuapp.com and click "Add File" on the home screen.  This will open the data projects index spreadsheet.
 
