@@ -14,5 +14,11 @@ On the Driveshaft Home Screen click "Data Projects Index" and then "Publish to n
 
 You should now see your project on the Driveshaft Home Page.
 
+### Publishing an Existing Project
 
-***
+An existing project can be published via the "publish to na-data-projects" button on the project page within Driveshaft.  This button then uploads a new version of the data to the relevant s3 endpoints and saves previous iterations with a hashed file name.
+
+Alternatively, by clicking on the "Instructions" button in the top right corner of the Driveshaft homepage, a shortcut button can be added to the bookmarks bar on Chrome.  This button can then be used whenever on a google sheet to publish that sheet.
+
+
+
